@@ -335,6 +335,9 @@ section.active {
     -webkit-backdrop-filter: blur(10px);
     transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
     box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    min-width: 0; /* Prevents grid blowout */
+    max-width: 100%;
+    overflow: hidden; /* Hard cap on boundary */
 }
 
 .program-card:hover, .theory-card:hover {
@@ -371,7 +374,8 @@ section.active {
 }
 .theory-content {
     color: var(--text-secondary); line-height: 1.6; font-size: 0.95rem; flex-grow: 1;
-    word-wrap: break-word; overflow-wrap: break-word; word-break: break-word; /* Prevents text cutting on mobile */
+    word-wrap: break-word; overflow-wrap: break-word; word-break: break-word; 
+    min-width: 0; max-width: 100%; overflow-x: auto; /* Keeps tables inside from stretching the card */
 }
 .theory-content p { margin-bottom: 0.75rem; max-width: 100%; }
 
@@ -501,7 +505,7 @@ pre[class*="language-"] {
     .header-banner { padding: 2rem 1.5rem; }
     .header-banner h2 { font-size: 2.5rem; }
     .menu-toggle { display: flex; }
-    .theory-grid { grid-template-columns: 1fr; width: 100%; }
+    .theory-grid { grid-template-columns: minmax(0, 1fr); width: 100%; }
 }
 
 @media (max-width: 768px) {
