@@ -1,0 +1,21 @@
+{
+  "name": "C++ Master Study Guide",
+  "short_name": "C++ Master",
+  "description": "Premium study guide for C++ Lab External by Team Comrades",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0a0c10",
+  "theme_color": "#0a0c10",
+  "icons": [
+    {
+      "src": "comrades_logo.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "comrades_logo.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}

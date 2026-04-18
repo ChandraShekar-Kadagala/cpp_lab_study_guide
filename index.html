@@ -1,0 +1,1666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C++ Master Study Guide</title>
+    <!-- Web App Manifest (PWA) -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#0a0c10">
+    <link rel="apple-touch-icon" href="comrades_logo.jpg">
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpeg" href="comrades_logo.jpg">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Prism Syntax Highlighting Theme (Dark) -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-twilight.min.css" rel="stylesheet" />
+</head>
+<body>
+    <!-- Landing Page Splash Screen -->
+    <div id="splash-screen">
+        <img src="comrades_logo.jpg" alt="Team Comrades Logo" class="splash-logo">
+        <div class="splash-text">TEAM COMRADES</div>
+        <button id="enter-btn" class="landing-btn">START STUDYING</button>
+        <div class="landing-footer">DRAFTED BY <span style="color:var(--accent-color); font-weight:800;">CHANDRA SHEKAR KADAGALA</span></div>
+    </div>
+
+    <!-- Animated Glassmorphism Background -->
+    <div class="bg-blobs">
+        <div class="blob-1"></div>
+        <div class="blob-2"></div>
+        <div class="blob-3"></div>
+    </div>    <!-- Mobile Menu Toggle -->
+    <button class="menu-toggle" id="menuToggle">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+    </button>
+
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h1>C++ Master</h1>
+            <div class="subtitle">Study Guide App</div>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#gunshot"><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right:8px;"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> TOP 15 GUNSHOT</a></li>
+            <li><a href="#theory"><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right:8px;"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"></path></svg> 10-Mark Theory Bank</a></li>
+            <li style="margin-top: 1rem; padding-left: 1rem; font-size: 0.75rem; color: #64748b; font-weight: 700; letter-spacing: 1px;">LAB PROGRAMS</li>
+            <li><a href="#section-a">Section A — Basic C++</a></li>
+            <li><a href="#section-b">Section B — Operators</a></li>
+            <li><a href="#section-c">Section C — Functions</a></li>
+            <li><a href="#section-d">Section D — Classes & OOP</a></li>
+            <li><a href="#section-e">Section E — Copy Constr</a></li>
+            <li><a href="#section-f">Section F — Inheritance</a></li>
+            <li><a href="#section-g">Section G — Polymorphism</a></li>
+            <li><a href="#section-h">Section H — Abstract</a></li>
+            <li style="margin-top: 1rem;"></li>
+            <li><a href="#important">Must-Write List</a></li>
+        </ul>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="main-wrapper">
+        <main class="main-content">
+            <div class="header-banner">
+                <h2>C++ Lab External <br><span style="color:var(--accent-color);">Full Package</span></h2>
+                <p>Score 30/30 with this comprehensive guide spanning every lab experiment from sections A through H, plus the most expected Gunshot Theory Bank. Designed for high performance learning.</p>
+            </div>
+
+            <!-- GUNSHOT QUESTIONS SECTION -->
+            <section id="gunshot">
+                <h3 class="section-title">🔥 🎯 TOP GUNSHOT 10-MARK QUESTIONS</h3>
+                <p style="margin-bottom: 2rem; color: var(--text-secondary);">These are <strong>not optional</strong>. Prepare these deepest for maximum probability of success.</p>
+                
+                <div class="theory-grid">
+                    
+                    <div class="theory-card gunshot-card">
+                        <div class="gunshot-title">1. OOP PRINCIPLES <span class="gunshot-badge">Most Expected</span></div>
+                        <div class="theory-content">
+                            <p><strong>Structure:</strong> Definition → 4 principles → explanation → advantages → conclusion.</p>
+                            <ul>
+                                <li><strong>Encapsulation:</strong> data + functions</li>
+                                <li><strong>Abstraction:</strong> hiding details</li>
+                                <li><strong>Inheritance:</strong> reuse</li>
+                                <li><strong>Polymorphism:</strong> many forms</li>
+                            </ul>
+                            <p style="margin-top:0.5rem; color: var(--text-primary);">👉 Add real-world example, and benefits (security, modularity, reuse).</p>
+                        </div>
+                    </div>
+                    
+                    <div class="theory-card gunshot-card">
+                        <div class="gunshot-title">2. CONSTRUCTORS <span class="gunshot-badge">Very High Chance</span></div>
+                        <div class="theory-content">
+                            <p><strong>Must Include:</strong></p>
+                            <ul>
+                                <li>Definition</li>
+                                <li>Types: Default, Parameterized, Copy</li>
+                                <li>Characteristics: Same name as class, no return type.</li>
+                            </ul>
+                            <p style="margin-top:0.5rem; color: var(--accent-color);">💥 Bonus point: Constructor order</p>
+                        </div>
+                    </div>
+                    
+                    <div class="theory-card gunshot-card">
+                        <div class="gunshot-title">3. FRIEND FUNCTION</div>
+                        <div class="theory-content">
+                            <p><strong>Must Include:</strong></p>
+                            <ul>
+                                <li>Definition and Syntax idea</li>
+                                <li>Need of friend function</li>
+                                <li>Advantages</li>
+                                <li><strong>Disadvantages</strong> (Very Important)</li>
+                            </ul>
+                            <p style="margin-top:0.5rem;">👉 Add example explanation (no code needed).</p>
+                        </div>
+                    </div>
+
+                    <div class="theory-card gunshot-card">
+                        <div class="gunshot-title">4. STATIC DATA MEMBERS</div>
+                        <div class="theory-content">
+                            <p><strong>Must Include:</strong></p>
+                            <ul>
+                                <li>Static variable: one copy</li>
+                                <li>Static function: no object needed</li>
+                                <li>Lifetime: entire program</li>
+                                <li>Use case: Object counting (showCount)</li>
+                            </ul>
+                            <p style="margin-top:0.5rem; border-left: 2px solid var(--accent-color); padding-left:0.5rem;">Mention: "Cannot access non-static members directly"</p>
+                        </div>
+                    </div>
+                    
+                    <div class="theory-card gunshot-card">
+                        <div class="gunshot-title">5. INHERITANCE + TYPES <span class="gunshot-badge">Core Unit 4</span></div>
+                        <div class="theory-content">
+                            <p><strong>Must Include:</strong></p>
+                            <ul>
+                                <li>Definition</li>
+                                <li>Types: Single, Multiple, Multilevel, Hierarchical</li>
+                                <li>Real-world example</li>
+                            </ul>
+                            <p style="margin-top:0.5rem;">👉 Add: Advantages (reuse, extensibility)</p>
+                        </div>
+                    </div>
+
+                    <div class="theory-card gunshot-card">
+                        <div class="gunshot-title">6. CONSTRUCTOR ORDER</div>
+                        <div class="theory-content">
+                            <p>Exam loves this specific question due to inheritance mechanics.</p>
+                            <ul>
+                                <li>Base constructor runs first</li>
+                                <li>Then derived constructor</li>
+                                <li>Order of inheritance matters completely</li>
+                            </ul>
+                            <p style="margin-top:0.5rem;">👉 Example explanation: Alpha → Beta → Gamma</p>
+                        </div>
+                    </div>
+                    
+                    <div class="theory-card gunshot-card">
+                        <div class="gunshot-title">7. POLYMORPHISM + TYPES</div>
+                        <div class="theory-content">
+                            <p><strong>Must Include:</strong></p>
+                            <ul>
+                                <li>Definition</li>
+                                <li>Types: Compile-time vs Runtime</li>
+                            </ul>
+                            <p style="margin-top:0.5rem;">👉 Examples: Overloading (compile) & Overriding (runtime)</p>
+                        </div>
+                    </div>
+                    
+                    <div class="theory-card gunshot-card">
+                        <div class="gunshot-title">8. FUNCTION OVERLOADING</div>
+                        <div class="theory-content">
+                            <p><strong>Must Include:</strong></p>
+                            <ul>
+                                <li>Same name, different parameters</li>
+                                <li>Form of Compile-time polymorphism</li>
+                                <li>Advantages: Readability, Flexibility</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="theory-card gunshot-card">
+                        <div class="gunshot-title">9. OPERATOR OVERLOADING</div>
+                        <div class="theory-content">
+                            <p><strong>Must Include:</strong></p>
+                            <ul>
+                                <li>Definition and Purpose</li>
+                                <li>Unary vs Binary</li>
+                                <li>Advantages</li>
+                            </ul>
+                            <p style="margin-top:0.5rem; color:var(--green-accent);">👉 CRITICAL: Mention "improves readability"</p>
+                        </div>
+                    </div>
+
+                    <div class="theory-card gunshot-card">
+                        <div class="gunshot-title">10. DATA HIDING & ENCAPSULATION</div>
+                        <div class="theory-content">
+                            <p>Fundamental OOP Concept. <strong>Must Include:</strong></p>
+                            <ul>
+                                <li>Private data members</li>
+                                <li>Public methods (getters/setters)</li>
+                                <li>Controlled access to object state</li>
+                            </ul>
+                            <p style="margin-top:0.5rem;">👉 Add: "Improves security and software robustess"</p>
+                        </div>
+                    </div>
+
+                    <div class="theory-card gunshot-card">
+                        <div class="gunshot-title">11. ABSTRACT CLASS + VIRTUAL FUNCTION</div>
+                        <div class="theory-content">
+                            <p>Advanced examiner favorite. <strong>Must Include:</strong></p>
+                            <ul>
+                                <li>Pure virtual function (= 0)</li>
+                                <li>Cannot create object of abstract class</li>
+                                <li>Used specifically as a base class</li>
+                            </ul>
+                            <p style="margin-top:0.5rem;">👉 Link directly to Runtime Polymorphism.</p>
+                        </div>
+                    </div>
+
+                    <div class="theory-card gunshot-card">
+                        <div class="gunshot-title">12. MULTIPLE INHERITANCE + AMBIGUITY</div>
+                        <div class="theory-content">
+                            <p><strong>Must Include:</strong></p>
+                            <ul>
+                                <li>Definition (multiple base classes)</li>
+                                <li>Problem: Ambiguity when function names clash</li>
+                                <li>Solution: Scope resolution operator (::)</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="theory-card gunshot-card">
+                        <div class="gunshot-title">13. DATA CONVERSION + PITFALLS</div>
+                        <div class="theory-content">
+                            <p>Rare but scoring! <strong>Must Include:</strong></p>
+                            <ul>
+                                <li>Type conversion types (basic to class, etc)</li>
+                                <li>Issues: Ambiguity, data loss, logic confusion</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="theory-card gunshot-card" style="grid-column: 1 / -1;">
+                        <div class="gunshot-title">14. OVERLOADING vs OVERRIDING <span class="gunshot-badge">Classic</span></div>
+                        <div class="theory-content">
+                            <p><strong>Must include this exact table structure:</strong></p>
+                            <table>
+                                <thead>
+                                    <tr><th>Overloading</th><th>Overriding</th></tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td>Compile-time polymorphism</td><td>Runtime polymorphism</td></tr>
+                                    <tr><td>Different parameters must be used</td><td>Same parameters must be used</td></tr>
+                                    <tr><td>Same or different return type</td><td>Must have same return type</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div class="theory-card gunshot-card">
+                        <div class="gunshot-title">15. ACCESS SPECIFIERS</div>
+                        <div class="theory-content">
+                            <p><strong>Must Include:</strong></p>
+                            <ul>
+                                <li>Private</li>
+                                <li>Protected</li>
+                                <li>Public</li>
+                            </ul>
+                            <p style="margin-top:0.5rem;">👉 Explain how inheritance modes alter these inside derived classes.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="theory-card" style="margin-top: 2rem; border-color: var(--accent-color); background: rgba(56, 189, 248, 0.05);">
+                    <div class="theory-title" style="color:var(--accent-color);">⚔️ FINAL STRATEGY</div>
+                    <div class="theory-content">
+                       <p>If only ONE question comes, there's an 80% chance it's from: <strong>OOP principles, Constructors, Inheritance, or Polymorphism.</strong></p>
+                       <p><strong>Action Plan:</strong><br>
+                       TODAY: Pick 5 gunshot questions and write full answers once.<br>
+                       TOMORROW: Revise all 15 and practice writing fast.</p>
+                    </div>
+                </div>
+            </section>
+
+        <!-- SECTION A -->
+        <section id="section-a">
+            <h3 class="section-title">SECTION A — BASIC C++ PROGRAMS</h3>
+
+            <div class="program-card">
+                <div class="program-title"><span class="program-num">1</span> Take two integers, operator from user</div>
+                <div class="code-wrapper">
+                    <div class="code-header">
+                        <span>arithmetic.cpp</span>
+                        <div style="display:flex; gap: 0.5rem;">
+                            <a href="https://onlinegdb.com/online_c++_compiler" target="_blank" style="text-decoration: none;" class="copy-btn">▶ Run Online</a>
+                            <button class="copy-btn"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> Copy</button>
+                        </div>
+                    </div>
+                    <pre><code class="language-cpp">#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    int a, b;
+    char op;
+    cin &gt;&gt; a &gt;&gt; b &gt;&gt; op;
+
+    switch (op) {
+        case '+': cout &lt;&lt; a + b; break;
+        case '-': cout &lt;&lt; a - b; break;
+        case '*': cout &lt;&lt; a * b; break;
+        case '/':
+            if (b != 0) cout &lt;&lt; a / b;
+            else cout &lt;&lt; "Division by zero";
+            break;
+        default: cout &lt;&lt; "Invalid operator";
+    }
+    return 0;
+}</code></pre>
+                </div>
+                <div class="sample-output">Output: 10 5 + <br> 15</div>
+            </div>
+
+            <div class="program-card">
+                <div class="program-title"><span class="program-num">2</span> Prime number</div>
+                <div class="code-wrapper">
+                    <div class="code-header">
+                        <span>prime.cpp</span>
+                        <div style="display:flex; gap: 0.5rem;">
+                            <a href="https://onlinegdb.com/online_c++_compiler" target="_blank" style="text-decoration: none;" class="copy-btn">▶ Run Online</a>
+                            <button class="copy-btn"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> Copy</button>
+                        </div>
+                    </div>
+                    <pre><code class="language-cpp">#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    int n, flag = 0;
+    cin &gt;&gt; n;
+
+    if (n &lt;= 1) flag = 1;
+    for (int i = 2; i * i &lt;= n; i++) {
+        if (n % i == 0) {
+            flag = 1;
+            break;
+        }
+    }
+
+    if (flag == 0) cout &lt;&lt; "Prime";
+    else cout &lt;&lt; "Not Prime";
+
+    return 0;
+}</code></pre>
+                </div>
+                <div class="sample-output">Output: 7 <br> Prime</div>
+            </div>
+
+            <div class="program-card">
+                <div class="program-title"><span class="program-num">3</span> Switch case demonstration</div>
+                <div class="code-wrapper">
+                    <div class="code-header">
+                        <span>switch.cpp</span>
+                        <div style="display:flex; gap: 0.5rem;">
+                            <a href="https://onlinegdb.com/online_c++_compiler" target="_blank" style="text-decoration: none;" class="copy-btn">▶ Run Online</a>
+                            <button class="copy-btn"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> Copy</button>
+                        </div>
+                    </div>
+                    <pre><code class="language-cpp">#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    int ch;
+    cin &gt;&gt; ch;
+
+    switch (ch) {
+        case 1: cout &lt;&lt; "Monday"; break;
+        case 2: cout &lt;&lt; "Tuesday"; break;
+        case 3: cout &lt;&lt; "Wednesday"; break;
+        default: cout &lt;&lt; "Invalid";
+    }
+    return 0;
+}</code></pre>
+                </div>
+            </div>
+
+            <div class="program-card">
+                <div class="program-title"><span class="program-num">4</span> Binary search</div>
+                <div class="code-wrapper">
+                    <div class="code-header">
+                        <span>binary_search.cpp</span>
+                        <div style="display:flex; gap: 0.5rem;">
+                            <a href="https://onlinegdb.com/online_c++_compiler" target="_blank" style="text-decoration: none;" class="copy-btn">▶ Run Online</a>
+                            <button class="copy-btn"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> Copy</button>
+                        </div>
+                    </div>
+                    <pre><code class="language-cpp">#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    int arr[] = {2, 4, 6, 8, 10, 12};
+    int n = 6, key;
+    cin &gt;&gt; key;
+
+    int low = 0, high = n - 1, mid;
+    bool found = false;
+
+    while (low &lt;= high) {
+        mid = (low + high) / 2;
+        if (arr[mid] == key) {
+            cout &lt;&lt; "Found at index " &lt;&lt; mid;
+            found = true;
+            break;
+        } else if (arr[mid] &lt; key) {
+            low = mid + 1;
+        } else {
+            high = mid - 1;
+        }
+    }
+
+    if (!found) cout &lt;&lt; "Not Found";
+    return 0;
+}</code></pre>
+                </div>
+            </div>
+
+            <div class="program-card">
+                <div class="program-title"><span class="program-num">5</span> Palindrome</div>
+                <div class="code-wrapper">
+                    <div class="code-header">
+                        <span>palindrome.cpp</span>
+                        <div style="display:flex; gap: 0.5rem;">
+                            <a href="https://onlinegdb.com/online_c++_compiler" target="_blank" style="text-decoration: none;" class="copy-btn">▶ Run Online</a>
+                            <button class="copy-btn"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> Copy</button>
+                        </div>
+                    </div>
+                    <pre><code class="language-cpp">#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    int n, temp, rev = 0;
+    cin &gt;&gt; n;
+    temp = n;
+
+    while (n &gt; 0) {
+        rev = rev * 10 + (n % 10);
+        n /= 10;
+    }
+
+    if (temp == rev) cout &lt;&lt; "Palindrome";
+    else cout &lt;&lt; "Not Palindrome";
+
+    return 0;
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION B -->
+        <section id="section-b">
+            <h3 class="section-title">SECTION B — OPERATORS & FUNCTION CONCEPTS</h3>
+            
+            <div class="program-card">
+                <div class="program-title"><span class="program-num">6</span> Arithmetic using cin/cout</div>
+                <div class="code-wrapper">
+                    <div class="code-header">
+                        <span>arithmetic_io.cpp</span>
+                        <div style="display:flex; gap: 0.5rem;">
+                            <a href="https://onlinegdb.com/online_c++_compiler" target="_blank" style="text-decoration: none;" class="copy-btn">▶ Run Online</a>
+                            <button class="copy-btn"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> Copy</button>
+                        </div>
+                    </div>
+                    <pre><code class="language-cpp">#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    int a, b;
+    char op;
+    cout &lt;&lt; "Enter two integers and operator: ";
+    cin &gt;&gt; a &gt;&gt; b &gt;&gt; op;
+
+    if (op == '+') cout &lt;&lt; a + b;
+    else if (op == '-') cout &lt;&lt; a - b;
+    else if (op == '*') cout &lt;&lt; a * b;
+    else if (op == '/') cout &lt;&lt; a / b;
+    else cout &lt;&lt; "Invalid";
+    return 0;
+}</code></pre>
+                </div>
+            </div>
+
+            <div class="program-card">
+                <div class="program-title"><span class="program-num">7</span> Prime checking with cout</div>
+                <div class="code-wrapper">
+                    <div class="code-header">
+                        <span>prime_cout.cpp</span>
+                        <button class="copy-btn"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> Copy</button>
+                    </div>
+                    <pre><code class="language-cpp">#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    int n, i, flag = 0;
+    cin &gt;&gt; n;
+
+    if (n &lt;= 1) flag = 1;
+    for (i = 2; i * i &lt;= n; i++) {
+        if (n % i == 0) {
+            flag = 1;
+            break;
+        }
+    }
+
+    if (flag == 0) cout &lt;&lt; "Prime";
+    else cout &lt;&lt; "Not Prime";
+    return 0;
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION C -->
+        <section id="section-c">
+            <h3 class="section-title">SECTION C — INLINE FUNCTIONS, CALL BY VALUE & REFERENCE, RECURSION</h3>
+            
+            <div class="program-card">
+                <div class="program-title"><span class="program-num">8</span> Inline function using call by value</div>
+                <div class="code-wrapper">
+                    <div class="code-header">
+                        <span>inline.cpp</span>
+                        <div style="display:flex; gap: 0.5rem;">
+                            <a href="https://onlinegdb.com/online_c++_compiler" target="_blank" style="text-decoration: none;" class="copy-btn">▶ Run Online</a>
+                            <button class="copy-btn"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> Copy</button>
+                        </div>
+                    </div>
+                    <pre><code class="language-cpp">#include &lt;iostream&gt;
+using namespace std;
+
+inline int increment(int x) {
+    return x + 1;
+}
+
+int main() {
+    int n;
+    cin &gt;&gt; n;
+    cout &lt;&lt; increment(n);
+    return 0;
+}</code></pre>
+                </div>
+            </div>
+
+            <div class="program-card">
+                <div class="program-title"><span class="program-num">9</span> Call by reference</div>
+                <div class="code-wrapper">
+                    <div class="code-header">
+                        <span>call_ref.cpp</span>
+                        <button class="copy-btn"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> Copy</button>
+                    </div>
+                    <pre><code class="language-cpp">#include &lt;iostream&gt;
+using namespace std;
+
+void change(int &amp;x) {
+    x = x + 10;
+}
+
+int main() {
+    int a = 5;
+    change(a);
+    cout &lt;&lt; a;
+    return 0;
+}</code></pre>
+                </div>
+            </div>
+
+            <div class="program-card">
+                <div class="program-title"><span class="program-num">10-11</span> Swap using value and reference</div>
+                <div class="code-wrapper">
+                    <div class="code-header">
+                        <span>swap.cpp</span>
+                        <button class="copy-btn"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> Copy</button>
+                    </div>
+                    <pre><code class="language-cpp">#include &lt;iostream&gt;
+using namespace std;
+
+void swapValue(int a, int b) {
+    int t = a;
+    a = b;
+    b = t;
+}
+
+void swapRef(int &amp;a, int &amp;b) {
+    int t = a;
+    a = b;
+    b = t;
+}
+
+int main() {
+    int x = 10, y = 20;
+    swapRef(x, y); // x becomes 20, y becomes 10
+    cout &lt;&lt; x &lt;&lt; " " &lt;&lt; y;
+    return 0;
+}</code></pre>
+                </div>
+            </div>
+            
+            <div class="program-card">
+                <div class="program-title"><span class="program-num">12</span> Factorial using recursion</div>
+                <div class="code-wrapper">
+                    <div class="code-header">
+                        <span>fact_recursive.cpp</span>
+                        <button class="copy-btn"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> Copy</button>
+                    </div>
+                    <pre><code class="language-cpp">#include &lt;iostream&gt;
+using namespace std;
+
+int fact(int n) {
+    if (n == 0 || n == 1) return 1;
+    return n * fact(n - 1);
+}
+
+int main() {
+    int n;
+    cin &gt;&gt; n;
+    cout &lt;&lt; fact(n);
+    return 0;
+}</code></pre>
+                </div>
+            </div>
+            
+            <div class="program-card">
+                <div class="program-title"><span class="program-num">13</span> Palindrome using function</div>
+                <div class="code-wrapper">
+                    <div class="code-header">
+                        <span>palindrome_func.cpp</span>
+                        <button class="copy-btn"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> Copy</button>
+                    </div>
+                    <pre><code class="language-cpp">#include &lt;iostream&gt;
+using namespace std;
+
+int reverseNum(int n) {
+    int rev = 0;
+    while (n &gt; 0) {
+        rev = rev * 10 + (n % 10);
+        n /= 10;
+    }
+    return rev;
+}
+
+int main() {
+    int n;
+    cin &gt;&gt; n;
+    if (n == reverseNum(n)) cout &lt;&lt; "Palindrome";
+    else cout &lt;&lt; "Not Palindrome";
+    return 0;
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION D -->
+        <section id="section-d">
+            <h3 class="section-title">SECTION D — CLASSES & OOP FUNDAMENTALS</h3>
+            
+            <div class="program-card">
+                <div class="program-title"><span class="program-num">14</span> Static member function showCount()</div>
+                <div class="code-wrapper">
+                    <div class="code-header">
+                        <span>static_member.cpp</span>
+                        <div style="display:flex; gap: 0.5rem;">
+                            <a href="https://onlinegdb.com/online_c++_compiler" target="_blank" style="text-decoration: none;" class="copy-btn">▶ Run Online</a>
+                            <button class="copy-btn"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> Copy</button>
+                        </div>
+                    </div>
+                    <pre><code class="language-cpp">#include &lt;iostream&gt;
+using namespace std;
+
+class Student {
+    static int count;
+public:
+    Student() { count++; }
+
+    static void showCount() {
+        cout &lt;&lt; "Number of objects created: " &lt;&lt; count &lt;&lt; endl;
+    }
+};
+
+int Student::count = 0;
+
+int main() {
+    Student s1, s2, s3;
+    Student::showCount();
+    return 0;
+}</code></pre>
+                </div>
+                <div class="sample-output">Output: Number of objects created: 3</div>
+            </div>
+
+            <div class="program-card">
+                <div class="program-title"><span class="program-num">15</span> Shopping list for departmental store</div>
+                <div class="code-wrapper">
+                    <div class="code-header">
+                        <span>shopping_list.cpp</span>
+                        <button class="copy-btn"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> Copy</button>
+                    </div>
+                    <pre><code class="language-cpp">#include &lt;iostream&gt;
+using namespace std;
+
+class Item {
+    int code, price;
+public:
+    void input() { cin &gt;&gt; code &gt;&gt; price; }
+    void display() const { cout &lt;&lt; "Code: " &lt;&lt; code &lt;&lt; ", Price: " &lt;&lt; price &lt;&lt; endl; }
+    int getCode() const { return code; }
+    int getPrice() const { return price; }
+};
+
+class ShoppingList {
+    Item items[20];
+    int n;
+public:
+    ShoppingList() : n(0) {}
+    void addItem() {
+        if (n &lt; 20) { items[n].input(); n++; }
+    }
+    void deleteItem(int code) {
+        int pos = -1;
+        for (int i = 0; i &lt; n; i++) {
+            if (items[i].getCode() == code) { pos = i; break; }
+        }
+        if (pos == -1) { cout &lt;&lt; "Item not found\n"; return; }
+        for (int i = pos; i &lt; n - 1; i++) items[i] = items[i + 1];
+        n--;
+        cout &lt;&lt; "Item deleted\n";
+    }
+    void printTotal() const {
+        int total = 0;
+        for (int i = 0; i &lt; n; i++) total += items[i].getPrice();
+        cout &lt;&lt; "Total = " &lt;&lt; total &lt;&lt; endl;
+    }
+    void displayAll() const {
+        for (int i = 0; i &lt; n; i++) items[i].display();
+    }
+};
+
+int main() {
+    ShoppingList s;
+    int choice;
+    do {
+        cin &gt;&gt; choice;
+        if (choice == 1) s.addItem();
+        else if (choice == 2) { int c; cin &gt;&gt; c; s.deleteItem(c); }
+        else if (choice == 3) s.displayAll();
+        else if (choice == 4) s.printTotal();
+    } while (choice != 5);
+    return 0;
+}</code></pre>
+                </div>
+            </div>
+
+            <div class="program-card">
+                <div class="program-title"><span class="program-num">17</span> Friend function — maximum of two numbers</div>
+                <div class="code-wrapper">
+                    <div class="code-header">
+                        <span>friend_max.cpp</span>
+                        <div style="display:flex; gap: 0.5rem;">
+                            <a href="https://onlinegdb.com/online_c++_compiler" target="_blank" style="text-decoration: none;" class="copy-btn">▶ Run Online</a>
+                            <button class="copy-btn"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> Copy</button>
+                        </div>
+                    </div>
+                    <pre><code class="language-cpp">#include &lt;iostream&gt;
+using namespace std;
+
+class Num2;
+
+class Num1 {
+    int a;
+public:
+    Num1(int x) : a(x) {}
+    friend void maxNum(Num1, Num2);
+};
+
+class Num2 {
+    int b;
+public:
+    Num2(int y) : b(y) {}
+    friend void maxNum(Num1, Num2);
+};
+
+void maxNum(Num1 x, Num2 y) {
+    if (x.a &gt; y.b) cout &lt;&lt; "Maximum = " &lt;&lt; x.a &lt;&lt; endl;
+    else cout &lt;&lt; "Maximum = " &lt;&lt; y.b &lt;&lt; endl;
+}
+
+int main() {
+    Num1 n1(10);
+    Num2 n2(25);
+    maxNum(n1, n2);
+    return 0;
+}</code></pre>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- SECTION E -->
+        <section id="section-e">
+            <h3 class="section-title">SECTION E — COPY CONSTRUCTOR, DYNAMIC MEMORY & OOP</h3>
+            
+            <div class="program-card">
+                <div class="program-title"><span class="program-num">20</span> Copy constructor</div>
+                <div class="code-wrapper">
+                    <div class="code-header">
+                        <span>copy_constructor.cpp</span>
+                        <div style="display:flex; gap: 0.5rem;">
+                            <a href="https://onlinegdb.com/online_c++_compiler" target="_blank" style="text-decoration: none;" class="copy-btn">▶ Run Online</a>
+                            <button class="copy-btn"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> Copy</button>
+                        </div>
+                    </div>
+                    <pre><code class="language-cpp">#include &lt;iostream&gt;
+using namespace std;
+
+class Sample {
+    int x;
+public:
+    Sample(int a) : x(a) {}
+
+    Sample(const Sample &amp;s) {
+        x = s.x;
+    }
+
+    void display() const {
+        cout &lt;&lt; "Value = " &lt;&lt; x &lt;&lt; endl;
+    }
+};
+
+int main() {
+    Sample s1(50);
+    Sample s2 = s1;
+    s1.display();
+    s2.display();
+    return 0;
+}</code></pre>
+                </div>
+            </div>
+
+            <div class="program-card">
+                <div class="program-title"><span class="program-num">22</span> Complex numbers operator overloading</div>
+                <div class="code-wrapper">
+                    <div class="code-header">
+                        <span>complex_overload.cpp</span>
+                        <div style="display:flex; gap: 0.5rem;">
+                            <a href="https://onlinegdb.com/online_c++_compiler" target="_blank" style="text-decoration: none;" class="copy-btn">▶ Run Online</a>
+                            <button class="copy-btn"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> Copy</button>
+                        </div>
+                    </div>
+                    <pre><code class="language-cpp">#include &lt;iostream&gt;
+using namespace std;
+
+class Complex {
+    int real, imag;
+public:
+    Complex(int r = 0, int i = 0) : real(r), imag(i) {}
+
+    Complex operator + (const Complex &amp;c) {
+        return Complex(real + c.real, imag + c.imag);
+    }
+
+    void display() const {
+        cout &lt;&lt; real &lt;&lt; " + " &lt;&lt; imag &lt;&lt; "i" &lt;&lt; endl;
+    }
+};
+
+int main() {
+    Complex c1(2, 3), c2(4, 5), c3;
+    c3 = c1 + c2;
+    c3.display();
+    return 0;
+}</code></pre>
+                </div>
+            </div>
+        </section>
+        
+        <!-- SECTION F -->
+        <section id="section-f">
+            <h3 class="section-title">SECTION F — CONSTRUCTORS & INHERITANCE</h3>
+
+            <div class="program-card">
+                <div class="program-title"><span class="program-num">30</span> Student, Test, Sports, Result Map</div>
+                <div class="code-wrapper">
+                    <div class="code-header">
+                        <span>result.cpp</span>
+                        <button class="copy-btn"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> Copy</button>
+                    </div>
+                    <pre><code class="language-cpp">#include &lt;iostream&gt;
+using namespace std;
+
+class Student {
+protected:
+    int rollNo;
+public:
+    void setRollNo(int r) { rollNo = r; }
+};
+
+class Test : public Student {
+protected:
+    int marks[5];
+public:
+    void setMarks() { for (int i = 0; i &lt; 5; i++) cin &gt;&gt; marks[i]; }
+    int totalMarks() const {
+        int sum = 0; for (int i = 0; i &lt; 5; i++) sum += marks[i]; return sum;
+    }
+};
+
+class Sports {
+protected:
+    int sportsScore;
+public:
+    void setSportsScore(int s) { sportsScore = s; }
+};
+
+class Result : public Test, public Sports {
+public:
+    void displayResult() {
+        cout &lt;&lt; "Final Score: " &lt;&lt; totalMarks() + sportsScore &lt;&lt; endl;
+    }
+};
+
+int main() {
+    Result r; r.setRollNo(1); r.setSportsScore(10); r.setMarks(); r.displayResult();
+    return 0;
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION G & H -->
+        <section id="section-g">
+            <h3 class="section-title">SECTION G & H — VIRTUAL FUNCTIONS & ABSTRACTION</h3>
+            
+            <div class="program-card">
+                <div class="program-title"><span class="program-num">33</span> Virtual functions — Shape hierarchy</div>
+                <div class="code-wrapper">
+                    <div class="code-header">
+                        <span>shape_virtual.cpp</span>
+                        <div style="display:flex; gap: 0.5rem;">
+                            <a href="https://onlinegdb.com/online_c++_compiler" target="_blank" style="text-decoration: none;" class="copy-btn">▶ Run Online</a>
+                            <button class="copy-btn"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> Copy</button>
+                        </div>
+                    </div>
+                    <pre><code class="language-cpp">#include &lt;iostream&gt;
+using namespace std;
+
+class Shape {
+public:
+    virtual float area() = 0;
+};
+
+class Circle : public Shape {
+    float r;
+public:
+    Circle(float radius) : r(radius) {}
+    float area() override { return 3.14f * r * r; }
+};
+
+class Rectangle : public Shape {
+    float l, w;
+public:
+    Rectangle(float x, float y) : l(x), w(y) {}
+    float area() override { return l * w; }
+};
+
+int main() {
+    Shape *s1 = new Circle(2);
+    Shape *s2 = new Rectangle(4, 5);
+    cout &lt;&lt; "Circle area = " &lt;&lt; s1-&gt;area() &lt;&lt; endl;
+    cout &lt;&lt; "Rectangle area = " &lt;&lt; s2-&gt;area() &lt;&lt; endl;
+    delete s1; delete s2;
+    return 0;
+}</code></pre>
+                </div>
+            </div>
+            
+            <div class="program-card">
+                <div class="program-title"><span class="program-num">34</span> Vehicle parking system with runtime polymorphism</div>
+                <div class="code-wrapper">
+                    <div class="code-header">
+                        <span>parking.cpp</span>
+                        <div style="display:flex; gap: 0.5rem;">
+                            <a href="https://onlinegdb.com/online_c++_compiler" target="_blank" style="text-decoration: none;" class="copy-btn">▶ Run Online</a>
+                            <button class="copy-btn"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> Copy</button>
+                        </div>
+                    </div>
+                    <pre><code class="language-cpp">#include &lt;iostream&gt;
+#include &lt;vector&gt;
+using namespace std;
+
+class Vehicle {
+protected:
+    string registrationNo;
+public:
+    Vehicle(string reg) : registrationNo(reg) {}
+    virtual void park() = 0;
+    virtual double calculateFee() = 0;
+    virtual ~Vehicle() {}
+};
+
+class Car : public Vehicle {
+public:
+    Car(string reg) : Vehicle(reg) {}
+    void park() override { cout &lt;&lt; "Car parked in 2 spots\n"; }
+    double calculateFee() override { return 20.0; }
+};
+
+int main() {
+    vector&lt;Vehicle*&gt; vehicles;
+    vehicles.push_back(new Car("CAR123"));
+
+    for (auto v : vehicles) {
+        v-&gt;park();
+        cout &lt;&lt; "Fee/hr = " &lt;&lt; v-&gt;calculateFee() &lt;&lt; endl;
+    }
+    for (auto v : vehicles) delete v;
+    return 0;
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <!-- THEORY SECTION -->
+        <section id="theory">
+            <h3 class="section-title">10-MARK THEORY QUESTIONS</h3>
+
+            <div class="theory-card">
+                <div class="theory-title">1. Explain Object-Oriented Programming and its principles.</div>
+                <div class="theory-content">
+                    <p>Object-Oriented Programming, or OOP, is a programming approach in which a program is designed using <strong>objects</strong> and <strong>classes</strong>. It is based on the idea of representing real-world entities in software form. Instead of writing code only around functions and logic, OOP builds software around data and the operations performed on that data. This makes programs easier to understand, maintain, extend, and reuse.</p>
+                    <p>The four main principles of OOP are <strong>encapsulation, abstraction, inheritance, and polymorphism</strong>. Encapsulation means combining data and methods into a single unit, the class. Abstraction means showing only the necessary details while hiding internal implementation. Inheritance means a new class can acquire properties and behavior from an existing class. Polymorphism means one interface can take many forms.</p>
+                    <p>OOP has several advantages. It supports code reuse, reduces duplication, makes debugging easier, and helps in modeling real-world problems naturally.</p>
+                </div>
+            </div>
+
+            <div class="theory-card">
+                <div class="theory-title">2. Define class and object. Explain with example and importance.</div>
+                <div class="theory-content">
+                    <p>A <strong>class</strong> is a user-defined blueprint or template that describes the properties and behaviors of a particular type of entity. It contains data members and member functions. An <strong>object</strong> is a real instance of that class created in memory. A class is only a design, while an object is the actual entity that works in the program.</p>
+                    <p>For example, if <code>Student</code> is a class, then <code>s1</code>, <code>s2</code>, and <code>s3</code> are objects of that class. The class may contain roll number, name, and marks, while each object stores its own values.</p>
+                    <p>The importance of class and object is that they allow programs to be structured in a meaningful way. A class groups related data and functions, and an object makes that design usable. This gives modularity, reusability, and clarity.</p>
+                </div>
+            </div>
+
+            <div class="theory-card">
+                <div class="theory-title">3. Explain encapsulation and data hiding.</div>
+                <div class="theory-content">
+                    <p>Encapsulation is the process of binding data members and member functions together into one unit called a class. It helps keep the program organized and protects the data from outside interference. Data hiding is the related concept in which internal data members are made private so that they cannot be accessed directly from outside the class.</p>
+                    <p>In C++, encapsulation is achieved using classes, and data hiding is achieved using access specifiers, especially <code>private</code>. Public member functions such as setters and getters are used to control access to private data.</p>
+                    <p>Encapsulation improves security, reduces complexity, and makes the class easier to maintain.</p>
+                </div>
+            </div>
+
+            <div class="theory-card">
+                <div class="theory-title">4. Explain abstraction.</div>
+                <div class="theory-content">
+                    <p>Abstraction means hiding the internal implementation details of a system and showing only the essential features to the user. It helps reduce complexity because the user does not need to know how a feature works internally; only what it does is important. In C++, abstraction is commonly achieved using classes, abstract classes, and pure virtual functions.</p>
+                    <p>A simple real-world example is an ATM machine. A user inserts a card, enters a PIN, and performs transactions without knowing the internal banking logic.</p>
+                    <p>Abstraction is important because it improves security, reduces unnecessary details, and makes the program easier to understand. It also supports reusability and clean design.</p>
+                </div>
+            </div>
+
+            <div class="theory-card">
+                <div class="theory-title">5. Explain access specifiers in C++.</div>
+                <div class="theory-content">
+                    <p>Access specifiers determine the accessibility of class members. The three main access specifiers are <strong>private, public, and protected</strong>. They are essential for implementing encapsulation and data protection.</p>
+                    <p>A <strong>private</strong> member can be accessed only inside the class. It is the most secure access level and is used for data hiding. A <strong>public</strong> member can be accessed from anywhere outside the class as long as the object is available. A <strong>protected</strong> member can be accessed inside the class and by derived classes, but not directly from outside code.</p>
+                    <p>These access specifiers are important because they control how much of the internal data is visible to the outside world.</p>
+                </div>
+            </div>
+
+            <div class="theory-card">
+                <div class="theory-title">6. Explain constructors and types of constructors.</div>
+                <div class="theory-content">
+                    <p>A constructor is a special member function that is automatically called when an object is created. Its main purpose is to initialize the object. A constructor has the same name as the class and no return type. Constructors are very important because they ensure that objects begin their life in a valid state.</p>
+                    <p>There are three main types of constructors. A <strong>default constructor</strong> takes no parameters and initializes objects with default values. A <strong>parameterized constructor</strong> takes arguments and initializes the object using those values. A <strong>copy constructor</strong> creates a new object as a copy of an existing object of the same class.</p>
+                </div>
+            </div>
+
+            <div class="theory-card">
+                <div class="theory-title">7. Explain destructor.</div>
+                <div class="theory-content">
+                    <p>A destructor is a special member function that is called automatically when an object is destroyed or goes out of scope. Its main purpose is to perform cleanup, such as releasing resources, closing files, or freeing memory. A destructor has the same name as the class with a tilde <code>~</code> before it, takes no arguments, and has no return type.</p>
+                    <p>Destructors are important because they support proper resource management and prevent leaks. When dynamic memory is used, destructor-based cleanup becomes even more important.</p>
+                    <p>A class can have only one destructor. It cannot be overloaded.</p>
+                </div>
+            </div>
+
+            <div class="theory-card">
+                <div class="theory-title">8. Explain inline functions.</div>
+                <div class="theory-content">
+                    <p>An inline function is a function that the compiler may expand at the point of the function call instead of performing a normal function call. This is mainly used for small, frequently called functions because it can reduce function-call overhead.</p>
+                    <p>Inline functions are useful when the function body is short, such as a simple increment or getter function. Since the code is expanded directly, execution may become faster. However, if the function is too large, using inline may increase code size and may not provide much benefit.</p>
+                    <p>Inline functions are only a suggestion to the compiler; the compiler may ignore it.</p>
+                </div>
+            </div>
+
+            <div class="theory-card">
+                <div class="theory-title">9. Explain friend functions with advantages and disadvantages.</div>
+                <div class="theory-content">
+                    <p>A friend function is a non-member function that is allowed to access the private and protected members of a class. This access is granted by declaring the function as a friend inside the class using the keyword <code>friend</code>.</p>
+                    <p>The advantages are that they provide flexibility and allow direct access to private data when necessary, for example finding the maximum of two numbers across different classes.</p>
+                    <p>The disadvantages are that they break strict data hiding and can reduce the security of a class if used too much. Therefore, friend functions should be used only when genuinely needed.</p>
+                </div>
+            </div>
+
+            <div class="theory-card">
+                <div class="theory-title">10. Explain static data members and static member functions.</div>
+                <div class="theory-content">
+                    <p>A static data member belongs to the class rather than to any object. This means all objects of the class share the same copy of that member. A static member function is a class-level function that can be called without creating an object. It can access only static data members because it does not have an implicit <code>this</code> pointer.</p>
+                    <p>Static members are used when a value must be shared across all objects, such as counting how many objects were created.</p>
+                    <p>The benefit of static members is that they reduce duplication and allow class-wide shared information. Their limitation is that they cannot access non-static members directly.</p>
+                </div>
+            </div>
+
+            <div class="theory-card">
+                <div class="theory-title">11. Explain copy constructor.</div>
+                <div class="theory-content">
+                    <p>A copy constructor is a special constructor that creates a new object by copying an existing object of the same class. It is used when an object is initialized from another object, passed by value, or returned from a function.</p>
+                    <p>The general form of a copy constructor is: <code>ClassName(const ClassName &amp;obj);</code></p>
+                    <p>It takes a reference to an object of the same class. This avoids unnecessary copying and is more efficient. A copy constructor is particularly important when a class uses dynamic memory. If copying is not handled properly, two objects may end up sharing the same memory, which can lead to errors.</p>
+                </div>
+            </div>
+
+            <div class="theory-card">
+                <div class="theory-title">12. Explain dynamic memory management in C++.</div>
+                <div class="theory-content">
+                    <p>Dynamic memory management is the process of allocating and releasing memory during program execution. It is done using <code>new</code> for allocation and <code>delete</code> for deallocation. This is useful when the amount of memory needed is not known at compile time.</p>
+                    <p>Dynamic memory gives flexibility because memory can be requested only when needed. It is widely used for objects, arrays, linked data structures, and situations where runtime size is variable. However, it must be handled carefully because forgetting to release memory causes memory leaks.</p>
+                </div>
+            </div>
+
+            <div class="theory-card">
+                <div class="theory-title">13. Explain function overloading and its advantages.</div>
+                <div class="theory-content">
+                    <p>Function overloading means having more than one function with the same name but different parameter lists in the same scope. The compiler decides which version to call based on the number, type, or order of the arguments. This is a form of compile-time polymorphism.</p>
+                    <p>The main advantage of function overloading is that it improves readability and avoids creating many differently named functions for similar tasks. For example, methods with the same purpose can be grouped under one name while still handling different inputs.</p>
+                    <p>Another advantage is flexibility. The same operation can be performed on different kinds of arguments without changing the function name.</p>
+                </div>
+            </div>
+
+            <div class="theory-card">
+                <div class="theory-title">14. Explain operator overloading.</div>
+                <div class="theory-content">
+                    <p>Operator overloading is a feature of C++ that allows operators such as <code>+</code>, <code>-</code>, <code>*</code>, <code>++</code>, and others to be given special meanings for user-defined types like classes. This helps objects behave in a natural and intuitive way.</p>
+                    <p>For example, complex numbers can use <code>+</code> to add real and imaginary parts. Operator overloading is a form of compile-time polymorphism because the operation is decided at compile time.</p>
+                    <p>The benefit of operator overloading is that it makes code more readable and natural. However, overloading should be used carefully because abusing it can make the meaning of operators confusing.</p>
+                </div>
+            </div>
+
+            <div class="theory-card">
+                <div class="theory-title">15. Explain unary and binary operator overloading.</div>
+                <div class="theory-content">
+                    <p>Unary operator overloading means redefining operators that work on a single operand, such as <code>++</code>, <code>--</code>, or unary <code>-</code>. Binary operator overloading means redefining operators that work on two operands, such as <code>+</code>, <code>-</code>, <code>*</code>, or <code>/</code>.</p>
+                    <p>In unary overloading, the object itself is modified or represented in a new way using a single operand. In binary overloading, one object interacts with another object through the operator. Complex-number addition and multiplication are classical examples of binary operator overloading.</p>
+                </div>
+            </div>
+
+            <div class="theory-card">
+                <div class="theory-title">16. Explain data conversion and its pitfalls.</div>
+                <div class="theory-content">
+                    <p>Data conversion means changing a value from one type to another. In C++, conversions may be from string to integer, integer to string, or between class types and basic types depending on the context.</p>
+                    <p>The advantage of conversion is that data can be processed in the required format. For example, a numeric value stored as a string can be converted to an integer for arithmetic operations. However, conversion must be done carefully because invalid input can cause errors or exceptions.</p>
+                    <p>The pitfalls include loss of precision, invalid results, ambiguity in overloaded conversions, and errors caused by inappropriate automatic conversion.</p>
+                </div>
+            </div>
+
+            <div class="theory-card">
+                <div class="theory-title">17. Explain polymorphism and its types.</div>
+                <div class="theory-content">
+                    <p>Polymorphism means &ldquo;many forms.&rdquo; In C++, it refers to the ability of a single interface to behave differently in different situations. The same function, operator, or message can produce different results depending on the type of object or the parameters used.</p>
+                    <p>There are two main types of polymorphism. <strong>Compile-time polymorphism</strong> includes function overloading and operator overloading. The compiler decides which function or operator version to use at compile time. <strong>Runtime polymorphism</strong> includes function overriding and virtual functions, where the decision is made at runtime based on the actual object type.</p>
+                </div>
+            </div>
+
+            <div class="theory-card">
+                <div class="theory-title">18. Explain inheritance and its real-world applications.</div>
+                <div class="theory-content">
+                    <p>Inheritance is an object-oriented feature in which a new class receives properties and behavior from an existing class. The existing class is called the base class, and the new one is the derived class. Inheritance is used to avoid code repetition and to create hierarchical relationships in software.</p>
+                    <p>In real life, inheritance is natural. For example, a Vehicle class may represent general features such as speed and registration number, while Car, Truck, and Motorcycle can inherit those common features and add their own special features.</p>
+                    <p>The main applications of inheritance are code reuse, extensibility, and better organization of programs.</p>
+                </div>
+            </div>
+
+            <div class="theory-card">
+                <div class="theory-title">19. Explain base class and derived class.</div>
+                <div class="theory-content">
+                    <p>A <strong>base class</strong> is the class whose properties and behavior are inherited by another class. A <strong>derived class</strong> is the class that inherits from the base class. The derived class can use base-class members and can also add its own new data and functions.</p>
+                    <p>The base class represents the general category, while the derived class represents a more specific version. For example, Student can be the base class, and Test or Sports can be derived classes.</p>
+                    <p>This relationship is important because it provides code reuse and supports specialization.</p>
+                </div>
+            </div>
+
+            <div class="theory-card">
+                <div class="theory-title">20. Explain derived class constructor and overriding member functions.</div>
+                <div class="theory-content">
+                    <p>When an object of a derived class is created, the constructor of the base class is called first, and then the constructor of the derived class is called. This ensures that inherited data is initialized before the derived part of the object.</p>
+                    <p>Overriding member functions means that a derived class provides its own version of a function that already exists in the base class. The function in the derived class has the same name, same parameter list, and same return type. This is a key technique in runtime polymorphism.</p>
+                </div>
+            </div>
+
+            <div class="theory-card">
+                <div class="theory-title">21. Explain abstract classes.</div>
+                <div class="theory-content">
+                    <p>An abstract class is a class that contains at least one pure virtual function. It cannot be instantiated directly, which means you cannot create an object of the abstract class itself. It is meant to be used as a base class for derived classes.</p>
+                    <p>A pure virtual function is written by assigning <code>= 0</code> to a virtual function. This forces every derived class to provide its own implementation. Abstract classes are useful when you want to define a common interface without specifying the exact behavior in the base class.</p>
+                </div>
+            </div>
+
+            <div class="theory-card">
+                <div class="theory-title">22. Explain inheritance and graphics shapes.</div>
+                <div class="theory-content">
+                    <p>Inheritance can be used to model graphics shapes very naturally. A general Shape class can represent common properties or common behavior, while specific shapes like Circle and Rectangle can inherit from it and define their own formulas and drawing behavior.</p>
+                    <p>In this design, the base Shape class represents the general concept of a shape, and derived classes implement specific behavior like area calculation or drawing. This avoids duplication because common structure is stored in the base class while shape-specific logic is stored in the derived class.</p>
+                </div>
+            </div>
+
+            <div class="theory-card">
+                <div class="theory-title">23. Explain public, protected, and private inheritance.</div>
+                <div class="theory-content">
+                    <p>C++ supports different inheritance access modes: public, protected, and private. These determine how base-class members are treated in the derived class.</p>
+                    <p>In <strong>public inheritance</strong>, public members of the base class remain public in the derived class, and protected members remain protected. This is the most common form and models an &ldquo;is-a&rdquo; relationship. In <strong>protected inheritance</strong>, public and protected members of the base class become protected in the derived class. In <strong>private inheritance</strong>, public and protected members of the base class become private in the derived class.</p>
+                </div>
+            </div>
+
+            <div class="theory-card">
+                <div class="theory-title">24. Explain types of inheritance.</div>
+                <div class="theory-content">
+                    <p>There are several types of inheritance in C++. The main ones are <strong>single inheritance, multiple inheritance, multilevel inheritance, hierarchical inheritance, and hybrid inheritance</strong>. These types describe how classes are arranged in a class hierarchy.</p>
+                    <p>In <strong>single inheritance</strong>, one derived class inherits from one base class. In <strong>multiple inheritance</strong>, one derived class inherits from more than one base class. In <strong>multilevel inheritance</strong>, a class is derived from another derived class, forming a chain. In <strong>hierarchical inheritance</strong>, one base class has multiple derived classes. <strong>Hybrid inheritance</strong> is a combination of two or more inheritance types.</p>
+                </div>
+            </div>
+
+            <div class="theory-card">
+                <div class="theory-title">25. Explain multiple inheritance and ambiguity with example.</div>
+                <div class="theory-content">
+                    <p>Multiple inheritance means a class inherits from more than one base class. It is useful when a derived class needs features from several different classes.</p>
+                    <p>Ambiguity occurs when two base classes have members with the same name and the derived class does not know which one to use. This creates a conflict. For example, if both base classes contain a function or variable with the same name, the compiler raises ambiguity. To solve this, the scope resolution operator is used to specify the base class explicitly.</p>
+                </div>
+            </div>
+
+            <div class="theory-card">
+                <div class="theory-title">26. Explain the difference between overloading and overriding.</div>
+                <div class="theory-content">
+                    <p>Overloading and overriding are both forms of polymorphism, but they are different. <strong>Overloading</strong> means the same function name is used with different parameter lists, and the choice is made at compile time. <strong>Overriding</strong> means a derived class writes its own version of a base-class function with the same signature, and the decision is made at runtime through virtual functions.</p>
+                    <p>A simple memory rule is: same name but different arguments = overloading; same name and same signature in a derived class = overriding.</p>
+                </div>
+            </div>
+
+            <div class="theory-card">
+                <div class="theory-title">27. Explain the concept of polymorphism.</div>
+                <div class="theory-content">
+                    <p>Polymorphism means &ldquo;many forms.&rdquo; In C++, it refers to the ability of a single interface to behave differently in different situations. The same function, operator, or message can produce different results depending on the type of object or the parameters used.</p>
+                    <p>Polymorphism is of two major types: compile-time polymorphism and runtime polymorphism. Compile-time polymorphism includes function overloading and operator overloading. Runtime polymorphism includes overriding and virtual functions.</p>
+                    <p>Polymorphism makes code flexible, reusable, and extendable. It allows the same name to represent multiple related actions.</p>
+                </div>
+            </div>
+
+            <div class="theory-card">
+                <div class="theory-title">28. Explain the types of polymorphism with use cases.</div>
+                <div class="theory-content">
+                    <p>Polymorphism is generally classified into <strong>compile-time polymorphism</strong> and <strong>runtime polymorphism</strong>. Compile-time polymorphism is resolved by the compiler, while runtime polymorphism is resolved during program execution.</p>
+                    <p>Compile-time polymorphism includes <strong>function overloading</strong> and <strong>operator overloading</strong>. These are useful when the same operation needs to behave differently for different arguments or objects. Runtime polymorphism includes <strong>function overriding</strong> and <strong>virtual functions</strong>, which are useful when the correct behavior should be selected based on the actual object type at runtime.</p>
+                </div>
+            </div>
+
+            <div class="theory-card">
+                <div class="theory-title">29. Explain the pitfalls of operator overloading and conversions.</div>
+                <div class="theory-content">
+                    <p>Operator overloading and type conversion are powerful, but they can cause problems if used carelessly. A major pitfall is that overloaded operators may become confusing if they do not behave in an intuitive way. For example, if an operator is given a strange or unexpected meaning, the code becomes hard to understand and maintain.</p>
+                    <p>Another pitfall is that automatic type conversions can create ambiguity or unexpected results. A conversion that seems convenient may actually reduce precision, hide bugs, or lead to wrong function selection.</p>
+                </div>
+            </div>
+
+            <div class="theory-card">
+                <div class="theory-title">30. Explain the role of OOP topics in your syllabus.</div>
+                <div class="theory-content">
+                    <p>Your syllabus is structured to move from basic programming concepts to object-oriented features and then to advanced OOP concepts. Unit 1 introduces the object-oriented world view, basic programming, and fundamental logic. Unit 2 covers classes and objects, encapsulation, inline functions, friend functions, constructors, and destructors. Unit 3 focuses on polymorphism, overloading, operator overloading, and data conversion. Unit 4 covers inheritance, abstract classes, access modes, and multiple inheritance.</p>
+                    <p>The overall goal of the syllabus is to make you comfortable designing real-world problems using classes, objects, inheritance hierarchies, and polymorphic behavior.</p>
+                </div>
+            </div>
+            
+        </section>
+
+        <!-- IMPORTANT SECTION -->
+        <section id="important">
+            <h3 class="section-title">🔥 🎯 TOP 8 MUST-WRITE PROGRAMS</h3>
+            <p style="margin-bottom: 2rem; color: var(--text-secondary);">Master these and you cover ~90-95% probability. You can handle almost any 2-program combination.</p>
+
+            <div class="program-card">
+                <div class="program-title"><span class="program-num">1</span> STATIC MEMBER (OBJECT COUNT)</div>
+                <p style="margin-bottom: 1rem; color: var(--text-secondary);"><strong>Why:</strong> Direct lab program, Easiest 10 marks, Frequently asked</p>
+                <div class="code-wrapper">
+                    <div class="code-header">
+                        <span>C++</span>
+                        <div class="actions">
+                            <button class="btn copy-btn"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> Copy</button>
+                            <a href="https://www.onlinegdb.com/online_c++_compiler" target="_blank" class="btn primary">▶ Run Online</a>
+                        </div>
+                    </div>
+<pre><code class="language-cpp">#include&lt;iostream&gt;
+using namespace std;
+
+class Student {
+    static int count;
+public:
+    Student() {
+        count++;
+    }
+    static void showCount() {
+        cout &lt;&lt; "Total objects: " &lt;&lt; count;
+    }
+};
+
+int Student::count = 0;
+
+int main() {
+    Student s1, s2, s3;
+    Student::showCount();
+}</code></pre>
+                </div>
+            </div>
+
+            <div class="program-card">
+                <div class="program-title"><span class="program-num">2</span> FRIEND FUNCTION (MAX OF TWO NUMBERS)</div>
+                <p style="margin-bottom: 1rem; color: var(--text-secondary);"><strong>Why:</strong> Classic external question</p>
+                <div class="code-wrapper">
+                    <div class="code-header">
+                        <span>C++</span>
+                        <div class="actions">
+                            <button class="btn copy-btn"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> Copy</button>
+                            <a href="https://www.onlinegdb.com/online_c++_compiler" target="_blank" class="btn primary">▶ Run Online</a>
+                        </div>
+                    </div>
+<pre><code class="language-cpp">#include&lt;iostream&gt;
+using namespace std;
+
+class B;
+
+class A {
+    int x;
+public:
+    A(int a){ x=a; }
+    friend void max(A, B);
+};
+
+class B {
+    int y;
+public:
+    B(int b){ y=b; }
+    friend void max(A, B);
+};
+
+void max(A a, B b){
+    if(a.x &gt; b.y)
+        cout&lt;&lt;"Max: "&lt;&lt;a.x;
+    else
+        cout&lt;&lt;"Max: "&lt;&lt;b.y;
+}
+
+int main(){
+    A a(10);
+    B b(20);
+    max(a,b);
+}</code></pre>
+                </div>
+            </div>
+
+            <div class="program-card">
+                <div class="program-title"><span class="program-num">3</span> COPY CONSTRUCTOR</div>
+                <p style="margin-bottom: 1rem; color: var(--text-secondary);"><strong>Why:</strong> Always comes in some form</p>
+                <div class="code-wrapper">
+                    <div class="code-header">
+                        <span>C++</span>
+                        <div class="actions">
+                            <button class="btn copy-btn"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> Copy</button>
+                            <a href="https://www.onlinegdb.com/online_c++_compiler" target="_blank" class="btn primary">▶ Run Online</a>
+                        </div>
+                    </div>
+<pre><code class="language-cpp">#include&lt;iostream&gt;
+using namespace std;
+
+class Demo {
+    int x;
+public:
+    Demo(int a){ x=a; }
+
+    Demo(Demo &amp;d){
+        x = d.x;
+    }
+
+    void show(){
+        cout&lt;&lt;x;
+    }
+};
+
+int main(){
+    Demo d1(100);
+    Demo d2 = d1;
+
+    d2.show();
+}</code></pre>
+                </div>
+            </div>
+
+            <div class="program-card">
+                <div class="program-title"><span class="program-num">4</span> OPERATOR OVERLOADING (COMPLEX ADDITION)</div>
+                <p style="margin-bottom: 1rem; color: var(--text-secondary);"><strong>Why:</strong> Core polymorphism topic</p>
+                <div class="code-wrapper">
+                    <div class="code-header">
+                        <span>C++</span>
+                        <div class="actions">
+                            <button class="btn copy-btn"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> Copy</button>
+                            <a href="https://www.onlinegdb.com/online_c++_compiler" target="_blank" class="btn primary">▶ Run Online</a>
+                        </div>
+                    </div>
+<pre><code class="language-cpp">#include&lt;iostream&gt;
+using namespace std;
+
+class Complex {
+    int r,i;
+public:
+    Complex(int a=0,int b=0){
+        r=a; i=b;
+    }
+
+    Complex operator + (Complex c){
+        return Complex(r+c.r, i+c.i);
+    }
+
+    void show(){
+        cout&lt;&lt;r&lt;&lt;"+"&lt;&lt;i&lt;&lt;"i";
+    }
+};
+
+int main(){
+    Complex c1(2,3), c2(4,5);
+    Complex c3 = c1 + c2;
+    c3.show();
+}</code></pre>
+                </div>
+            </div>
+
+            <div class="program-card">
+                <div class="program-title"><span class="program-num">5</span> CONSTRUCTOR ORDER (INHERITANCE)</div>
+                <p style="margin-bottom: 1rem; color: var(--text-secondary);"><strong>Why:</strong> Theory + program combo</p>
+                <div class="code-wrapper">
+                    <div class="code-header">
+                        <span>C++</span>
+                        <div class="actions">
+                            <button class="btn copy-btn"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> Copy</button>
+                            <a href="https://www.onlinegdb.com/online_c++_compiler" target="_blank" class="btn primary">▶ Run Online</a>
+                        </div>
+                    </div>
+<pre><code class="language-cpp">#include&lt;iostream&gt;
+using namespace std;
+
+class A{
+public:
+    A(){ cout&lt;&lt;"A\n"; }
+};
+
+class B{
+public:
+    B(){ cout&lt;&lt;"B\n"; }
+};
+
+class C : public A, public B{
+public:
+    C(){ cout&lt;&lt;"C\n"; }
+};
+
+int main(){
+    C obj;
+}</code></pre>
+                </div>
+            </div>
+
+            <div class="program-card">
+                <div class="program-title"><span class="program-num">6</span> VIRTUAL FUNCTION (SHAPE)</div>
+                <p style="margin-bottom: 1rem; color: var(--text-secondary);"><strong>Why:</strong> Runtime polymorphism core concept</p>
+                <div class="code-wrapper">
+                    <div class="code-header">
+                        <span>C++</span>
+                        <div class="actions">
+                            <button class="btn copy-btn"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> Copy</button>
+                            <a href="https://www.onlinegdb.com/online_c++_compiler" target="_blank" class="btn primary">▶ Run Online</a>
+                        </div>
+                    </div>
+<pre><code class="language-cpp">#include&lt;iostream&gt;
+using namespace std;
+
+class Shape{
+public:
+    virtual void area()=0;
+};
+
+class Circle : public Shape{
+    float r;
+public:
+    Circle(float x){ r=x; }
+
+    void area(){
+        cout&lt;&lt;3.14*r*r;
+    }
+};
+
+int main(){
+    Shape *s;
+    Circle c(2);
+
+    s=&amp;c;
+    s-&gt;area();
+}</code></pre>
+                </div>
+            </div>
+
+            <div class="program-card">
+                <div class="program-title"><span class="program-num">7</span> FUNCTION OVERLOADING</div>
+                <p style="margin-bottom: 1rem; color: var(--text-secondary);"><strong>Why:</strong> Easy + scoring</p>
+                <div class="code-wrapper">
+                    <div class="code-header">
+                        <span>C++</span>
+                        <div class="actions">
+                            <button class="btn copy-btn"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> Copy</button>
+                            <a href="https://www.onlinegdb.com/online_c++_compiler" target="_blank" class="btn primary">▶ Run Online</a>
+                        </div>
+                    </div>
+<pre><code class="language-cpp">#include&lt;iostream&gt;
+using namespace std;
+
+class Demo{
+public:
+    void add(int a){
+        cout&lt;&lt;a&lt;&lt;endl;
+    }
+
+    void add(int a,int b){
+        cout&lt;&lt;a+b&lt;&lt;endl;
+    }
+};
+
+int main(){
+    Demo d;
+    d.add(5);
+    d.add(5,10);
+}</code></pre>
+                </div>
+            </div>
+
+            <div class="program-card">
+                <div class="program-title"><span class="program-num">8</span> MULTIPLE INHERITANCE (RESULT SYSTEM)</div>
+                <p style="margin-bottom: 1rem; color: var(--text-secondary);"><strong>Why:</strong> HIGH chance + full concept</p>
+                <div class="code-wrapper">
+                    <div class="code-header">
+                        <span>C++</span>
+                        <div class="actions">
+                            <button class="btn copy-btn"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> Copy</button>
+                            <a href="https://www.onlinegdb.com/online_c++_compiler" target="_blank" class="btn primary">▶ Run Online</a>
+                        </div>
+                    </div>
+<pre><code class="language-cpp">#include&lt;iostream&gt;
+using namespace std;
+
+class Student{
+protected:
+    int roll;
+public:
+    void setRoll(int r){ roll=r; }
+};
+
+class Test : public Student{
+protected:
+    int m1,m2;
+public:
+    void setMarks(int a,int b){
+        m1=a; m2=b;
+    }
+};
+
+class Sports{
+protected:
+    int score;
+public:
+    void setScore(int s){ score=s; }
+};
+
+class Result : public Test, public Sports{
+public:
+    void display(){
+        cout&lt;&lt;"Total: "&lt;&lt;m1+m2+score;
+    }
+};
+
+int main(){
+    Result r;
+    r.setRoll(1);
+    r.setMarks(50,60);
+    r.setScore(10);
+    r.display();
+}</code></pre>
+                </div>
+            </div>
+
+            <!-- Backup & Strategy Card -->
+            <div class="theory-card" style="margin-top: 2rem; border-color: var(--accent-color); background: rgba(56, 189, 248, 0.05);">
+                <div class="theory-title" style="color:var(--accent-color);">⚡ BONUS & FINAL EXAM STRATEGY</div>
+                <div class="theory-content">
+                    <p style="color: var(--danger-accent); font-weight: 700;">👉 BACKUP PROGRAMS (If Time Left):</p>
+                    <ul style="margin-bottom: 1rem;">
+                        <li>Dynamic memory (`new/delete`)</li>
+                        <li>Data hiding (Rectangle)</li>
+                        <li>Friend swap</li>
+                        <li>`this` pointer</li>
+                    </ul>
+
+                    <p style="color: var(--accent-color); font-weight: 700;">⚔️ FINAL STRATEGY:</p>
+                    <ul>
+                        <li><strong>If Program 1:</strong> Static / Friend / Copy</li>
+                        <li><strong>If Program 2:</strong> Inheritance / Virtual / Overloading</li>
+                    </ul>
+
+                    <p style="margin-top: 1.5rem; color: var(--danger-accent); font-weight: 800;">🚨 STRICT INSTRUCTION (DO THIS NOW):</p>
+                    <ol>
+                        <li>Write ANY 2 programs without seeing.</li>
+                        <li>Compile mentally.</li>
+                        <li>Check mistakes.</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER SECTION -->
+        <footer class="site-footer">
+            <div class="credits">DRAFTED BY <span class="highlight">CHANDRA SHEKAR KADAGALA</span></div>
+            <div class="brand">TEAM COMRADES</div>
+        </footer>
+
+    </main>
+</div>
+
+    <!-- Prism Syntax Highlighting Script -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-c.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-cpp.min.js"></script>
+    
+    <!-- Custom scripts -->
+    <script src="script.js"></script>
+    
+    <!-- PWA Service Worker Registration -->
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('sw.js').then(registration => {
+                    console.log('ServiceWorker registered successfully');
+                }).catch(err => {
+                    console.log('ServiceWorker registration failed: ', err);
+                });
+            });
+        }
+    </script>
+</body>
+</html>
